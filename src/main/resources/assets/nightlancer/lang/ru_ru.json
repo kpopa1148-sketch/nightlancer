@@ -1,0 +1,5 @@
+{
+  "entity.nightlancer.lancer": "Полый Копейщик",
+  "death.attack.lancer_spear": "%1$s был уведён во тьму",
+  "death.attack.lancer_spear.player": "%1$s был пронзён копьём: %2$s"
+}

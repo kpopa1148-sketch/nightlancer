@@ -1,0 +1,5 @@
+{
+  "entity.nightlancer.lancer": "Hollow Lancer",
+  "death.attack.lancer_spear": "%1$s was taken into the dark",
+  "death.attack.lancer_spear.player": "%1$s was impaled by %2$s"
+}
